@@ -1,0 +1,1 @@
+Apache Solr standalone in component bdm-solr-webapp.
